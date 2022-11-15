@@ -3,9 +3,9 @@
 ### 检查服务是否启动
 `systemctl status mysql.service`
 ### 查看mysql初始密码
-sudo vim /etc/mysql/debian.cnf
+`sudo vim /etc/mysql/debian.cnf`
 ### 修改密码
-use mysql; 
+`use mysql; 
 update user set authentication_string='***' where user='root';
 flush privileges;
-quit;
+quit;`

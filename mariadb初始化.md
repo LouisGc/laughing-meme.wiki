@@ -9,3 +9,4 @@
 `update user set authentication_string='***' where user='root';`  
 `flush privileges;`  
 `quit;`
+### 授权访问

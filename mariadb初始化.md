@@ -10,3 +10,5 @@
 `flush privileges;`  
 `quit;`
 ### 授权访问
+`GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' WITH GRANT OPTION; `  
+`flush privileges;`

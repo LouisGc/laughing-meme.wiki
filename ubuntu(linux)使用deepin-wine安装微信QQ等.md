@@ -1,4 +1,4 @@
-来源：https://blog.csdn.net/wanttifa/article/details/126599775
+来源：https://blog.csdn.net/wanttifa/article/details/126599775  
 一、安装方法
 1.添加仓库
 首次使用时，你需要运行如下一条命令将移植仓库添加到系统中。
